@@ -20151,5 +20151,740 @@
     "avg_price_usd": 83282.05,
     "total_cost_usd": 0.0,
     "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-09",
+    "btc": 271,
+    "avg_price_usd": 81685.89,
+    "total_cost_usd": 22136876.19,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-09",
+    "btc": -2413,
+    "avg_price_usd": 81685.89,
+    "total_cost_usd": -197108052.57,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-09",
+    "btc": -105,
+    "avg_price_usd": 81685.89,
+    "total_cost_usd": -8577018.45,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-09",
+    "btc": 0,
+    "avg_price_usd": 81685.89,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-12",
+    "btc": 250,
+    "avg_price_usd": 86194,
+    "total_cost_usd": 22000000,
+    "company": "strategy"
+  },
+  {
+    "date": "2026-10-12",
+    "btc": -792,
+    "avg_price_usd": 83690.87,
+    "total_cost_usd": -66283169.04,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-12",
+    "btc": -43,
+    "avg_price_usd": 83690.87,
+    "total_cost_usd": -3598707.41,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-12",
+    "btc": -15,
+    "avg_price_usd": 83690.87,
+    "total_cost_usd": -1255363.05,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-12",
+    "btc": 0,
+    "avg_price_usd": 83690.87,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-13",
+    "btc": 792,
+    "avg_price_usd": 81794.85,
+    "total_cost_usd": 64781521.2,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-13",
+    "btc": 1239,
+    "avg_price_usd": 81794.85,
+    "total_cost_usd": 101343819.15,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-13",
+    "btc": -5,
+    "avg_price_usd": 81794.85,
+    "total_cost_usd": -408974.25,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-13",
+    "btc": 0,
+    "avg_price_usd": 81794.85,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-14",
+    "btc": -1358,
+    "avg_price_usd": 83115.1,
+    "total_cost_usd": -112870305.8,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-14",
+    "btc": -1869,
+    "avg_price_usd": 83115.1,
+    "total_cost_usd": -155342121.9,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-14",
+    "btc": -5,
+    "avg_price_usd": 83115.1,
+    "total_cost_usd": -415575.5,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-14",
+    "btc": 0,
+    "avg_price_usd": 83115.1,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-15",
+    "btc": 203,
+    "avg_price_usd": 81603.65,
+    "total_cost_usd": 16565540.95,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-15",
+    "btc": -5,
+    "avg_price_usd": 81603.65,
+    "total_cost_usd": -408018.25,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-15",
+    "btc": 0,
+    "avg_price_usd": 81603.65,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-16",
+    "btc": -130,
+    "avg_price_usd": 82155.54,
+    "total_cost_usd": -10680220.2,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-16",
+    "btc": -20,
+    "avg_price_usd": 82155.54,
+    "total_cost_usd": -1643110.8,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-16",
+    "btc": -93,
+    "avg_price_usd": 82155.54,
+    "total_cost_usd": -7640465.22,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-19",
+    "btc": 267,
+    "avg_price_usd": 82900,
+    "total_cost_usd": 22000000,
+    "company": "strategy"
+  },
+  {
+    "date": "2026-10-19",
+    "btc": 7245,
+    "avg_price_usd": 82019.58,
+    "total_cost_usd": 594231857.1,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-19",
+    "btc": -1021,
+    "avg_price_usd": 82019.58,
+    "total_cost_usd": -83741991.18,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-19",
+    "btc": -676,
+    "avg_price_usd": 82019.58,
+    "total_cost_usd": -55445236.08,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-19",
+    "btc": 0,
+    "avg_price_usd": 82019.58,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-20",
+    "btc": 362,
+    "avg_price_usd": 81875.26,
+    "total_cost_usd": 29638844.12,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-21",
+    "btc": -108,
+    "avg_price_usd": 82943.83,
+    "total_cost_usd": -8957933.64,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-22",
+    "btc": -1698,
+    "avg_price_usd": 84082.27,
+    "total_cost_usd": -142771694.46,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-22",
+    "btc": 7,
+    "avg_price_usd": 84082.27,
+    "total_cost_usd": 588575.89,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-22",
+    "btc": 96,
+    "avg_price_usd": 84082.27,
+    "total_cost_usd": 8071897.92,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-23",
+    "btc": -391,
+    "avg_price_usd": 81328.21,
+    "total_cost_usd": -31799330.11,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-23",
+    "btc": -15,
+    "avg_price_usd": 81328.21,
+    "total_cost_usd": -1219923.15,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-23",
+    "btc": 0,
+    "avg_price_usd": 81328.21,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-26",
+    "btc": 1381,
+    "avg_price_usd": 80048.85,
+    "total_cost_usd": 110547461.85,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-27",
+    "btc": 1879,
+    "avg_price_usd": 80029.43,
+    "total_cost_usd": 150375298.97,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-27",
+    "btc": -5,
+    "avg_price_usd": 80029.43,
+    "total_cost_usd": -400147.15,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-27",
+    "btc": 0,
+    "avg_price_usd": 80029.43,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-28",
+    "btc": 1675,
+    "avg_price_usd": 80800.83,
+    "total_cost_usd": 135341390.25,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-28",
+    "btc": 304,
+    "avg_price_usd": 80800.83,
+    "total_cost_usd": 24563452.32,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-28",
+    "btc": -5,
+    "avg_price_usd": 80800.83,
+    "total_cost_usd": -404004.15,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-28",
+    "btc": 0,
+    "avg_price_usd": 80800.83,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-29",
+    "btc": 158,
+    "avg_price_usd": 81274.37,
+    "total_cost_usd": 12841350.46,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-29",
+    "btc": 130,
+    "avg_price_usd": 81274.37,
+    "total_cost_usd": 10565668.1,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-29",
+    "btc": -5,
+    "avg_price_usd": 81274.37,
+    "total_cost_usd": -406371.85,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-29",
+    "btc": 0,
+    "avg_price_usd": 81274.37,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-10-30",
+    "btc": -3056,
+    "avg_price_usd": 77838.81,
+    "total_cost_usd": -237875403.36,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-10-30",
+    "btc": -2630,
+    "avg_price_usd": 77838.81,
+    "total_cost_usd": -204716070.3,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-10-30",
+    "btc": -715,
+    "avg_price_usd": 77838.81,
+    "total_cost_usd": -55654749.15,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-10-30",
+    "btc": -191,
+    "avg_price_usd": 77838.81,
+    "total_cost_usd": -14867212.71,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-02",
+    "btc": 811,
+    "avg_price_usd": 80846,
+    "total_cost_usd": 66000000,
+    "company": "strategy"
+  },
+  {
+    "date": "2026-11-02",
+    "btc": -6497,
+    "avg_price_usd": 78293.84,
+    "total_cost_usd": -508675078.48,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-02",
+    "btc": 49,
+    "avg_price_usd": 78293.84,
+    "total_cost_usd": 3836398.16,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-02",
+    "btc": -5,
+    "avg_price_usd": 78293.84,
+    "total_cost_usd": -391469.2,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-02",
+    "btc": 0,
+    "avg_price_usd": 78293.84,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-04",
+    "btc": -2512,
+    "avg_price_usd": 77384.59,
+    "total_cost_usd": -194390090.08,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-04",
+    "btc": 3043,
+    "avg_price_usd": 77384.59,
+    "total_cost_usd": 235481307.37,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-04",
+    "btc": -5,
+    "avg_price_usd": 77384.59,
+    "total_cost_usd": -386922.95,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-04",
+    "btc": -676,
+    "avg_price_usd": 77384.59,
+    "total_cost_usd": -52311982.84,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-05",
+    "btc": -1566,
+    "avg_price_usd": 80442.71,
+    "total_cost_usd": -125973283.86,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-05",
+    "btc": -2630,
+    "avg_price_usd": 80442.71,
+    "total_cost_usd": -211564327.3,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-05",
+    "btc": -666,
+    "avg_price_usd": 80442.71,
+    "total_cost_usd": -53574844.86,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-05",
+    "btc": 0,
+    "avg_price_usd": 80442.71,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-06",
+    "btc": -5319,
+    "avg_price_usd": 76005.51,
+    "total_cost_usd": -404273307.69,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-06",
+    "btc": 565,
+    "avg_price_usd": 76005.51,
+    "total_cost_usd": 42943113.15,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-06",
+    "btc": -161,
+    "avg_price_usd": 76005.51,
+    "total_cost_usd": -12236887.11,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-06",
+    "btc": 0,
+    "avg_price_usd": 76005.51,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-09",
+    "btc": 1036,
+    "avg_price_usd": 79012,
+    "total_cost_usd": 82000000,
+    "company": "strategy"
+  },
+  {
+    "date": "2026-11-09",
+    "btc": -2852,
+    "avg_price_usd": 74740.42,
+    "total_cost_usd": -213159677.84,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-10",
+    "btc": -4685,
+    "avg_price_usd": 75266.77,
+    "total_cost_usd": -352624817.45,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-10",
+    "btc": -500,
+    "avg_price_usd": 75266.77,
+    "total_cost_usd": -37633385.0,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-10",
+    "btc": -10,
+    "avg_price_usd": 75266.77,
+    "total_cost_usd": -752667.7,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-10",
+    "btc": 0,
+    "avg_price_usd": 75266.77,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-12",
+    "btc": -456,
+    "avg_price_usd": 73974.39,
+    "total_cost_usd": -33732321.84,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-13",
+    "btc": -1177,
+    "avg_price_usd": 71371.98,
+    "total_cost_usd": -84004820.46,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-13",
+    "btc": -3757,
+    "avg_price_usd": 71371.98,
+    "total_cost_usd": -268144528.86,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-13",
+    "btc": -782,
+    "avg_price_usd": 71371.98,
+    "total_cost_usd": -55812888.36,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-13",
+    "btc": -534,
+    "avg_price_usd": 71371.98,
+    "total_cost_usd": -38112637.32,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-13",
+    "btc": 0,
+    "avg_price_usd": 71371.98,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-16",
+    "btc": 485,
+    "avg_price_usd": 68887,
+    "total_cost_usd": 33000000,
+    "company": "strategy"
+  },
+  {
+    "date": "2026-11-16",
+    "btc": -552,
+    "avg_price_usd": 65305.28,
+    "total_cost_usd": -36048514.56,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-16",
+    "btc": -102,
+    "avg_price_usd": 65305.28,
+    "total_cost_usd": -6661138.56,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-17",
+    "btc": -2105,
+    "avg_price_usd": 64840.87,
+    "total_cost_usd": -136490031.35,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-17",
+    "btc": -282,
+    "avg_price_usd": 64840.87,
+    "total_cost_usd": -18285125.34,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-17",
+    "btc": 17,
+    "avg_price_usd": 64840.87,
+    "total_cost_usd": 1102294.79,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-18",
+    "btc": 2376,
+    "avg_price_usd": 64889.41,
+    "total_cost_usd": 154177238.16,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-18",
+    "btc": -2376,
+    "avg_price_usd": 64889.41,
+    "total_cost_usd": -154177238.16,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-18",
+    "btc": -1108,
+    "avg_price_usd": 64889.41,
+    "total_cost_usd": -71897466.28,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-19",
+    "btc": -328,
+    "avg_price_usd": 62996.68,
+    "total_cost_usd": -20662911.04,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-19",
+    "btc": -168,
+    "avg_price_usd": 62996.68,
+    "total_cost_usd": -10583442.24,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-20",
+    "btc": -20416,
+    "avg_price_usd": 61921.36,
+    "total_cost_usd": -1264186485.76,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-20",
+    "btc": -1978,
+    "avg_price_usd": 61921.36,
+    "total_cost_usd": -122480450.08,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-20",
+    "btc": -228,
+    "avg_price_usd": 61921.36,
+    "total_cost_usd": -14118070.08,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-20",
+    "btc": 0,
+    "avg_price_usd": 61921.36,
+    "total_cost_usd": 0.0,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-23",
+    "btc": 457,
+    "avg_price_usd": 64898,
+    "total_cost_usd": 30000000,
+    "company": "strategy"
+  },
+  {
+    "date": "2026-11-23",
+    "btc": 217,
+    "avg_price_usd": 61172.02,
+    "total_cost_usd": 13274328.34,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-23",
+    "btc": -582,
+    "avg_price_usd": 61172.02,
+    "total_cost_usd": -35602115.64,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-23",
+    "btc": -1220,
+    "avg_price_usd": 61172.02,
+    "total_cost_usd": -74629864.4,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-24",
+    "btc": -11272,
+    "avg_price_usd": 61227.55,
+    "total_cost_usd": -690156943.6,
+    "company": "blackrock-ibit"
+  },
+  {
+    "date": "2026-11-24",
+    "btc": -739,
+    "avg_price_usd": 61227.55,
+    "total_cost_usd": -45247159.45,
+    "company": "fidelity-fbtc"
+  },
+  {
+    "date": "2026-11-24",
+    "btc": -5,
+    "avg_price_usd": 61227.55,
+    "total_cost_usd": -306137.75,
+    "company": "grayscale"
+  },
+  {
+    "date": "2026-11-24",
+    "btc": 66,
+    "avg_price_usd": 61227.55,
+    "total_cost_usd": 4041018.3,
+    "company": "grayscale-mini"
+  },
+  {
+    "date": "2026-11-25",
+    "btc": -5500,
+    "avg_price_usd": 59758.92,
+    "total_cost_usd": -328674060.0,
+    "company": "blackrock-ibit"
   }
 ]
